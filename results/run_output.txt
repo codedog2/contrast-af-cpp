@@ -1,0 +1,43 @@
+[AF] Analyzing 9 image(s) in images
+
+  [ 1/9] focus_00_sigma06.0.jpg       800x600  10.6 ms
+  [ 2/9] focus_01_sigma04.5.jpg       800x600  10.6 ms
+  [ 3/9] focus_02_sigma03.0.jpg       800x600  10.8 ms
+  [ 4/9] focus_03_sigma01.5.jpg       800x600  12.4 ms
+  [ 5/9] focus_04_sigma00.0.jpg       800x600  14.3 ms
+  [ 6/9] focus_05_sigma01.5.jpg       800x600  14.1 ms
+  [ 7/9] focus_06_sigma03.0.jpg       800x600  11.8 ms
+  [ 8/9] focus_07_sigma04.5.jpg       800x600  10.1 ms
+  [ 9/9] focus_08_sigma06.0.jpg       800x600  9.8 ms
+
++-----+----------------------------+--------------+--------------+--------------+
+|  #  | Filename                   |  VarLapl.    |  Tenengrad   |  ModLapl.    |
++-----+----------------------------+--------------+--------------+--------------+
+|   0 | focus_00_sigma06.0.jpg     |        0.72  |       78.47  |        0.00  |
+|   1 | focus_01_sigma04.5.jpg     |        1.13  |      133.53  |        0.00  |
+|   2 | focus_02_sigma03.0.jpg     |        4.51  |      702.42  |        0.09  |
+|   3 | focus_03_sigma01.5.jpg     |      132.53  |     8308.15  |        9.11  |
+|   4 | focus_04_sigma00.0.jpg     |    96339.41* |   156071.41* |      210.97* |
+|   5 | focus_05_sigma01.5.jpg     |      132.53  |     8308.15  |        9.11  |
+|   6 | focus_06_sigma03.0.jpg     |        4.51  |      702.42  |        0.09  |
+|   7 | focus_07_sigma04.5.jpg     |        1.13  |      133.53  |        0.00  |
+|   8 | focus_08_sigma06.0.jpg     |        0.72  |       78.47  |        0.00  |
++-----+----------------------------+--------------+--------------+--------------+
+  (* = highest score for that metric)
+
+In-focus frame:
+  Variance of Laplacian -> focus_04_sigma00.0.jpg
+  Tenengrad             -> focus_04_sigma00.0.jpg
+  Modified Laplacian    -> focus_04_sigma00.0.jpg
+  Consensus across all metrics: index 4
+
+[AF] CSV written to results/sharpness.csv
+
+=== 3x3 Region-Wise Sharpness Map (Variance of Laplacian) ===
+Best frame: focus_04_sigma00.0.jpg
+
+    103593.7   106076.4   103064.0 
+    106946.4   117865.0*  116117.8 
+     73145.8    73259.1    66717.2 
+
+  Peak region (active AF point): center
